@@ -1,6 +1,6 @@
 *** Settings ***
 Library    SeleniumLibrary
-Library    MyKeywords.py
+Library    ../keywords/MyKeywords.py
 
 *** Variables ***
 ${URL}     https://ecommerce-playground.lambdatest.io/index.php?route=account/login

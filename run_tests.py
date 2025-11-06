@@ -14,7 +14,7 @@ load_dotenv(dotenv_path=env_path, override=True)
 if len(sys.argv) > 1:
     test_file = sys.argv[1]
 else:
-    test_file = "."  # Run all .robot files in current directory
+    test_file = "tests"  # Run all .robot files in current directory
 
 # Run the robot test
 result = subprocess.run(["robot", test_file], env=os.environ)

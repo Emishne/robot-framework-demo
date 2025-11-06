@@ -4,6 +4,8 @@ Library          SeleniumLibrary
 *** Variables ***
 ${URL}           https://ecommerce-playground.lambdatest.io/index.php?route=account/login
 ${BROWSER}       Chrome
+# Credentials are loaded from environment variables (set via .env file)
+# %{VARIABLE} syntax reads from environment variables
 ${USERNAME}      %{TEST_USERNAME}
 ${PASSWORD}      %{TEST_PASSWORD}
 

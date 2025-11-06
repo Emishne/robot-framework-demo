@@ -1,6 +1,6 @@
-# LambdaTest Robot Framework Demo
+# Robot Framework Demo
 
-Robot Framework automation tests for LambdaTest eCommerce Playground.
+Robot Framework automation tests using LambdaTest eCommerce Playground as the test application.
 
 ## Prerequisites
 
@@ -33,8 +33,8 @@ python run_tests.py
 
 ### Run specific test:
 ```bash
-python run_tests.py login_test.robot
-python run_tests.py advanced_login_test.robot
+python run_tests.py tests/login_test.robot
+python run_tests.py tests/advanced_login_test.robot
 ```
 
 ### Alternative - Set environment variables manually:
@@ -43,24 +43,24 @@ python run_tests.py advanced_login_test.robot
 ```powershell
 $env:TEST_USERNAME="your_email@example.com"
 $env:TEST_PASSWORD="your_password"
-robot login_test.robot
+robot tests/login_test.robot
 ```
 
 **macOS/Linux:**
 ```bash
 export TEST_USERNAME="your_email@example.com"
 export TEST_PASSWORD="your_password"
-robot login_test.robot
+robot tests/login_test.robot
 ```
 
 ## Test Cases
 
-### Demo 1: Simple Login Test (login_test.robot)
+### Demo 1: Simple Login Test (tests/login_test.robot)
 - Uses only built-in Robot Framework keywords and SeleniumLibrary
 - No custom Python keywords
 - Shows the four main sections: Settings, Variables, Test Cases, Keywords
 
-### Demo 2: Advanced Login Test (advanced_login_test.robot)
+### Demo 2: Advanced Login Test (tests/advanced_login_test.robot)
 - Demonstrates custom Python keywords via MyKeywords.py
 - Shows when to use custom keywords: reusability, complex logic, external integrations
 
@@ -71,9 +71,11 @@ robot login_test.robot
 ├── README.md                
 ├── requirements.txt         
 ├── run_tests.py             # Loads .env and runs tests
-├── login_test.robot         # Simple demo (no custom keywords)
-├── MyKeywords.py            # Custom Python keywords library
-└── advanced_login_test.robot # Advanced demo (uses MyKeywords.py)
+├── keywords/
+│   └── MyKeywords.py        
+└── tests/
+    ├── advanced_login_test.robot 
+    └── login_test.robot          
 ```
 
 ## Reports
@@ -99,4 +101,4 @@ This repository can be extended to run tests on LambdaTest's cloud platform for 
 
 To run on LambdaTest, you would modify the browser capabilities to use LambdaTest's remote WebDriver URL and add your LambdaTest credentials. This enables testing across multiple browser/OS combinations without local setup.
 
-For more details on LambdaTest integration, visit: https://www.lambdatest.com/support/docs/robot-framework-with-selenium/
+For more details on LambdaTest integration, visit:  https://www.lambdatest.com/support/docs/robot-with-selenium-running-robot-automation-scripts-on-lambdatest-selenium-grid/
