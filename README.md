@@ -88,17 +88,3 @@ Robot Framework generates three output files after each test run:
 ## Security Note
 
 **Never commit credentials to version control.** Always use environment variables or `.env` files that are gitignored. The `.env` file is excluded from version control and should contain your real credentials locally only.
-
-## Later: Running on LambdaTest
-
-This repository can be extended to run tests on LambdaTest's cloud platform for cross-browser testing:
-
-**Benefits:**
-- Cross-OS and browser coverage
-- Parallel execution at scale
-- Integration with CI/CD pipelines
-- Third-party reporting integrations (Slack, Allure, ReportPortal)
-
-To run on LambdaTest, you would modify the browser capabilities to use LambdaTest's remote WebDriver URL and add your LambdaTest credentials. This enables testing across multiple browser/OS combinations without local setup.
-
-For more details on LambdaTest integration, visit:  https://www.lambdatest.com/support/docs/robot-with-selenium-running-robot-automation-scripts-on-lambdatest-selenium-grid/
